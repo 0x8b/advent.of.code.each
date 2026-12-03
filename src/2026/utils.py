@@ -21,6 +21,10 @@ def find_index(collection, predicate):
     )
 
 
+def find_indices(collection, predicate):
+    return [i for i, obj in enumerate(collection) if predicate(obj)]
+
+
 def matrix(data, *, separator=",", try_parse=False):
     if isinstance(data, str):
         data = data.strip().split("\n")
