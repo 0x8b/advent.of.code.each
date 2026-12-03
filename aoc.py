@@ -23,6 +23,7 @@ _ = load_dotenv(find_dotenv())
 
 AVAILABLE_STARS_PER_YEAR = {
     2025: 24,
+    2026: 24,
 }
 
 

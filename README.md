@@ -1,5 +1,16 @@
-# Advent of Code 2015-2025 (317 of 518 stars)
+# Advent of Code 2015-2026 (319 of 524 stars)
 
+
+
+## [Advent of Code 2026](https://adventofcode.com/2026) 🦌 2/24
+
+|Day|Puzzle|Progress|Solutions|Input|Notes|
+|:---:|:--|:---:|---|---|:--|
+|1|[Dusty Shed](https://adventofcode.com/2026/day/1)|🦌🦌|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2026/01.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2026/01.txt)||
+|2|[Fulminating Farmland](https://adventofcode.com/2026/day/2)||[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2026/02.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2026/02.txt)||
+|3|[Foggy Forest](https://adventofcode.com/2026/day/3)||[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2026/03.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2026/03.txt)||
+
+&nbsp;
 
 
 ## [Advent of Code 2025](https://adventofcode.com/2025) 🎅 17/24
@@ -98,7 +109,7 @@
 |7|[No Space Left On Device](https://adventofcode.com/2022/day/7)|🍪🍪|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2022/07.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2022/07.txt)||
 |8|[Treetop Tree House](https://adventofcode.com/2022/day/8)|🍪🍪|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2022/08.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2022/08.txt)||
 |9|[Rope Bridge](https://adventofcode.com/2022/day/9)|🍪🍪|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2022/09.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2022/09.txt)||
-|10|[Cathode-Ray Tube](https://adventofcode.com/2022/day/10)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2022/10.txt)||
+|10|[Cathode-Ray Tube](https://adventofcode.com/2022/day/10)||[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2022/10.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2022/10.txt)||
 |11|[Monkey in the Middle](https://adventofcode.com/2022/day/11)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2022/11.txt)||
 |12|[Hill Climbing Algorithm](https://adventofcode.com/2022/day/12)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2022/12.txt)||
 |13|[Distress Signal](https://adventofcode.com/2022/day/13)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2022/13.txt)||
@@ -184,7 +195,7 @@
 &nbsp;
 
 
-## [Advent of Code 2019](https://adventofcode.com/2019) 🎄 14/50
+## [Advent of Code 2019](https://adventofcode.com/2019) 🎄 16/50
 
 |Day|Puzzle|Progress|Solutions|Input|Notes|
 |:---:|:--|:---:|---|---|:--|
@@ -194,7 +205,7 @@
 |4|[Secure Container](https://adventofcode.com/2019/day/4)|🎄🎄|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2019/04.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2019/04.txt)||
 |5|[Sunny with a Chance of Asteroids](https://adventofcode.com/2019/day/5)|🎄🎄|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2019/05.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2019/05.txt)||
 |6|[Universal Orbit Map](https://adventofcode.com/2019/day/6)|🎄🎄|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2019/06.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2019/06.txt)||
-|7|[Amplification Circuit](https://adventofcode.com/2019/day/7)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2019/07.txt)||
+|7|[Amplification Circuit](https://adventofcode.com/2019/day/7)|🎄🎄|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2019/07.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2019/07.txt)||
 |8|[Space Image Format](https://adventofcode.com/2019/day/8)|🎄🎄|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2019/08.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2019/08.txt)||
 |9|[Sensor Boost](https://adventofcode.com/2019/day/9)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2019/09.txt)||
 |10|[Monitoring Station](https://adventofcode.com/2019/day/10)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2019/10.txt)||
@@ -300,7 +311,7 @@
 |11|[Radioisotope Thermoelectric Generators](https://adventofcode.com/2016/day/11)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2016/11.txt)||
 |12|[Leonardo's Monorail](https://adventofcode.com/2016/day/12)|🦌🦌|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2016/12.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2016/12.txt)||
 |13|[A Maze of Twisty Little Cubicles](https://adventofcode.com/2016/day/13)|🦌🦌|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2016/13.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2016/13.txt)||
-|14|[One-Time Pad](https://adventofcode.com/2016/day/14)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2016/14.txt)||
+|14|[One-Time Pad](https://adventofcode.com/2016/day/14)||[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2016/14.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2016/14.txt)||
 |15|[Timing is Everything](https://adventofcode.com/2016/day/15)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2016/15.txt)||
 |16|[Dragon Checksum](https://adventofcode.com/2016/day/16)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2016/16.txt)||
 |17|[Two Steps Forward](https://adventofcode.com/2016/day/17)|||[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2016/17.txt)||
