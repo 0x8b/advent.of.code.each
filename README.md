@@ -1,13 +1,13 @@
-# Advent of Code 2015-2026 (322 of 524 stars)
+# Advent of Code 2015-2026 (323 of 524 stars)
 
 
 
-## [Advent of Code 2026](https://adventofcode.com/2026) 🦌 5/24
+## [Advent of Code 2026](https://adventofcode.com/2026) 🦌 6/24
 
 |Day|Puzzle|Progress|Solutions|Input|Notes|
 |:---:|:--|:---:|---|---|:--|
 |1|[Dusty Shed](https://adventofcode.com/2026/day/1)|🦌🦌|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2026/01.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2026/01.txt)||
-|2|[Fulminating Farmland](https://adventofcode.com/2026/day/2)|🦌|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2026/02.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2026/02.txt)||
+|2|[Fulminating Farmland](https://adventofcode.com/2026/day/2)|🦌🦌|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2026/02.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2026/02.txt)||
 |3|[Foggy Forest](https://adventofcode.com/2026/day/3)|🦌🦌|[Python](https://github.com/0x8b/advent.of.code.each/blob/main/src/2026/03.py)|[👁️ input](https://github.com/0x8b/advent.of.code.each/blob/main/data/2026/03.txt)||
 
 &nbsp;
